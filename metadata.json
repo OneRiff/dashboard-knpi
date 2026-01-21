@@ -1,0 +1,5 @@
+{
+  "name": "KNPI Blog Admin Dashboard",
+  "description": "A high-performance, modern admin dashboard for managing KNPI blog content, featuring article CRUD with Markdown support, category management, and secure authentication.",
+  "requestFramePermissions": []
+}
